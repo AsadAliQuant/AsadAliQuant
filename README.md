@@ -32,11 +32,6 @@ With 8+ years of experience across **AI, automation, and eLearning**, I speciali
 
 💼 **Mission:** Build intelligent systems that *think, talk, and act* — so businesses and learners can focus on growth, not grunt work.
 
----
-
-- 🌱 I’m currently learning deep learning for **computer vision**
-- 📫 How to reach me **asadaly.dev@outlook.com**
-
 <h3 align="left">Languages and Tools:</h3>
 <p align="left"> 
 <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> 
