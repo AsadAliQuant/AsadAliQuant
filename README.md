@@ -6,7 +6,7 @@
 🚀 **AI Engineer | Deep Learning & Computer Vision | Moodle Certified Developer**
 
 I build **self-sustaining AI systems** and **intelligent LMS platforms** that automate, scale, and grow businesses.  
-With 8+ years of experience across **AI, automation, and eLearning**, I specialize in merging **machine intelligence with real-world applications** — from AI agents and voice automation to Moodle plugin and theme development.
+8+ years as a full stack software engineer with experience in production, and 4+ years in AI development and integration. Skilled in the deployment of AI agents, agentic workflows, RAG systems, voice AI agents and Chatbots, and embedding AI into web and cloud applications. Proficient with retrieval, vector search with FAISS and vector-databases, prompt and context engineering, data pipelines, REST API and production deployment. Proficient in Python, FastAPI, LangChain, AWS, Google Cloud Run, Docker, Firebase, React, and Moodle. Provided solutions for overseas clients with regards to AI, cloud and e-Learning.
 
 ### 🧠 What I Build
 - 🤖 **Custom AI Agents** – LLM-powered assistants for support, sales, and operations (OpenAI, Claude, Gemini, LangGraph, CrewAI).  
